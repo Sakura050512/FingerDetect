@@ -1,0 +1,6 @@
+1 Database\1.bmp Database\1.mdl rightIndex1
+2 Database\2.bmp Database\2.mdl rightIndex2
+3 Database\3.bmp Database\3.mdl rightLittle
+4 Database\4.bmp Database\4.mdl rightThumb1
+5 Database\5.bmp Database\5.mdl rightMiddle1
+6 Database\6.bmp Database\6.mdl leftThumb1
